@@ -1,8 +1,3 @@
-<!-- Nuxt 3 Portfolio (Static, Netlify/Vercel Ready)
-This is a recruiter-focused portfolio for a Laravel / PHP / Vue / Nuxt / Docker developer
-Deploy: `nuxi generate` → dist/
--->
-
 <script setup lang="ts">
 
   const {
@@ -50,9 +45,9 @@ const projects = [
     <!-- Hero -->
     <section class="max-w-6xl mx-auto px-6 py-24">
       <h1 class="text-4xl md:text-6xl font-bold leading-tight">
-        Software Developer
-        <span class="block text-indigo-400">Laravel • PHP • Vue • Nuxt • Docker</span>
+        Pamela Fermac
       </h1>
+      <h1 class="block text-3xl md:text-5xl font-bold font-sans text-indigo-400">Software Developer • Laravel • PHP • Vue • Nuxt </h1>
       <p class="mt-6 max-w-2xl text-gray-300">
         I build scalable backend systems, clean APIs and modern frontend applications.
         Focused on performance, maintainability and real‑world business needs.
@@ -122,7 +117,7 @@ const projects = [
 
     <!-- Footer -->
     <footer class="text-center py-8 text-gray-500 text-sm">
-      © {{ new Date().getFullYear() }} Software Developer Portfolio
+      © {{ new Date().getFullYear() }} Pamela Fermac. All rights reserved.
     </footer>
   </div>
 </template>
