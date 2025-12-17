@@ -13,7 +13,7 @@ Personal portfolio website showcasing enterprise and personal projects built wit
 - **NYSC Portal (Hizox)** – Production web portal with structured forms and scalable UI patterns.
 
 ## 🌍 Live Demo
-👉 https://YOUR-DEPLOYED-URL.netlify.app
+👉 https://pfermac.netlify.app/
 
 ## 📄 About
 This portfolio is designed for recruiters and hiring managers to quickly evaluate real-world experience, code structure and architecture.
